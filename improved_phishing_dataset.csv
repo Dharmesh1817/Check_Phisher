@@ -1,0 +1,11 @@
+url,has_ip,has_at,url_length,count_dots,has_https,has_suspicious_words,Label
+https://www.google.com,0,0,23,2,1,0,0
+http://198.51.100.1/login,1,0,27,3,0,1,1
+https://secure-amazon-login.com/verify,0,0,35,3,1,1,1
+http://example.com@phishingsite.com,0,1,36,3,0,1,1
+https://www.w3schools.com,0,0,28,2,1,0,0
+http://free-gift-card.com,0,0,24,2,0,1,1
+https://bankofamerica.com,0,0,24,2,1,0,0
+http://paypal-login-security-check.com,0,0,36,4,0,1,1
+https://en.wikipedia.org/wiki/Main_Page,0,0,35,3,1,0,0
+http://update-info-now.com,0,0,25,2,0,1,1
