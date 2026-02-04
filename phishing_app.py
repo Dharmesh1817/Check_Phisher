@@ -39,3 +39,34 @@ if st.button("Predict"):
     else:
         st.warning("Please enter a URL.")
 
+# ---------------- Chrome Extension Section ----------------
+st.markdown("---")
+st.subheader("🔌 Phisher 2.0 Chrome Extension")
+
+st.write(
+    "Enable real-time phishing detection directly in your browser "
+    "using our Chrome Extension."
+)
+
+st.markdown(
+    """
+    <a href="https://github.com/Dharmesh1817/phisher-chrome-extension" target="_blank">
+        <button style="
+            padding:10px 18px;
+            font-size:15px;
+            background-color:#1f6f43;
+            color:white;
+            border:none;
+            border-radius:6px;
+            cursor:pointer;">
+            Add Chrome Extension
+        </button>
+    </a>
+    """,
+    unsafe_allow_html=True
+)
+
+st.caption(
+    "Steps: Download ZIP → Chrome → Extensions → Enable Developer Mode → Load Unpacked"
+)
+
